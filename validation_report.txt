@@ -1,0 +1,13 @@
+Execution validation
+====================
+Script exit code: 0
+Raw rows: 4269
+After exact duplicate removal: 4244
+After re-post removal: 4180
+After impossible/outlier row removal: 4174
+Final rows: 4174
+Final columns: 48
+Duplicate rows in final CSV: 0
+Maximum km_driven retained: 420634
+Maximum price_lakh after corrections: 16.68
+Remaining missing values: engine_cc and mileage_kmpl only, for electric vehicles (not applicable).
